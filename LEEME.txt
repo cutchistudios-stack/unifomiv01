@@ -1,0 +1,34 @@
+UNIFORMI — PROTOTIPO WEB PREMIUM (HTML/CSS/JS)
+
+Abrir index.html en Chrome, Edge, Firefox o Safari.
+Para publicar en un hosting: subir juntos todos los archivos HTML, styles.css, app.js y la carpeta assets.
+
+Páginas principales:
+- index.html: Inicio
+- nosotros.html: Nosotros
+- soluciones.html: Soluciones, seis accesos a catálogos
+- metodo.html: Nuestro método
+- contacto.html: Formulario B2B
+- catalogo.html?categoria=industria (y salud, horeca, turismo, banca, educacion): seis vistas interactivas de catálogo.
+
+El catálogo es PSEUDO-3D (carrusel con profundidad mediante CSS), no tiene modelos 3D / WebGL. Las fotos de productos son REFERENCIALES tomadas de la presentación corporativa suministrada. No representan fichas de producto verificadas.
+
+El video es un espacio DEMOSTRATIVO. Para usar video real, reemplazar la ventana modal por etiqueta <video> con el MP4 aprobado o embed autorizado.
+
+El formulario valida campos y prepara un email usando mailto (sin destinatario configurado); NO almacena ni envía solicitudes al servidor. Antes de publicar: configurar endpoint de formulario y antispam, dirección oficial, política de privacidad, consentimientos, respaldo/hosting, optimización SEO real, GA4 y Search Console si corresponde.
+
+El isotipo es un recurso extraído del Brand Book de UNIFORMI. La palabra UNIFORMI en el encabezado es texto tipográfico provisional, sustituir por el logotipo horizontal corporativo original cuando se entregue el archivo exportado de marca.
+
+Fotos disponibles fueron extraídas de la PRESENTACIÓN CORPORATIVA enviada por el cliente. Verificar derechos, usos y que las fotos genéricas puedan publicarse comercialmente. Las cifras deben revalidarse.
+
+Prototipo pensado para valoración del diseño. No equivale al despliegue de producción ni a un catálogo e-commerce.
+
+
+ACTUALIZACIÓN 15 DICIEMBRE 2026
+- Se amplió Soluciones a 13 categorías, conservando las seis originales y agregando Médicos, Oficina, Seguridad, Hotelería, Equipos de ciclismo, Carreras y maratones y Clubes deportivos.
+- Cada categoría nueva funciona dentro del catálogo interactivo existente (carrusel con efecto pseudo-3D).
+- Se añadieron Bordado y Sublimación en Soluciones y acceso desde Inicio.
+- Se actualizaron las opciones de sector en el formulario y la precarga desde los catálogos.
+- Se reutilizan fotografías sectoriales referenciales para las nuevas líneas: NO representan artículos reales, stock ni especificaciones confirmadas. Sustituir por material autorizado y validado antes de publicar.
+- No se implementó comercio electrónico ni rotación de modelos 3D reales.
+- El formulario sigue siendo un prototipo sin entrega automática al servidor.
